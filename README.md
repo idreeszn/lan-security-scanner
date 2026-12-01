@@ -1,3 +1,4 @@
+
 # LAN Scanner — Device, Open-Port & Default-Credential Checker
 
 A small Python tool that scans your local network, lists the devices it
@@ -99,3 +100,6 @@ python3 lan_scanner.py --csv results.csv --i-have-permission
 
 Use and modify freely for your own learning and portfolio. No warranty —
 you're responsible for how and where you run it.
+
+# lan-security-scanner
+Python tool to discover LAN devices, scan common router/camera/NVR ports, and flag default credentials — home-network security auditing project
